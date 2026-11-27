@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка декабрьского календаря</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="posts-data.js"></script>
+  <script defer src="button-schedule.js"></script>
+  <script defer src="button-sparks.js"></script>
+  <script defer src="calendar.js"></script>
+  <meta name="robots" content="noindex">
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const date = document.querySelector('#preview-date');
+      const render = () => showDate(date.value);
+      date.addEventListener('change', render);
+      render();
+    });
+  </script>
+</head>
+<body>
+  <div class="preview">
+    <label for="preview-date">Дата для проверки</label>
+    <select id="preview-date">
+      <option value="2026-11-30">30 ноября · до старта</option>
+      <option value="2026-12-01" selected>1 декабря</option>
+      <option value="2026-12-02">2 декабря</option>
+      <option value="2026-12-03">3 декабря</option>
+      <option value="2026-12-04">4 декабря</option>
+      <option value="2026-12-05">5 декабря</option>
+      <option value="2026-12-06">6 декабря</option>
+      <option value="2026-12-07">7 декабря</option>
+      <option value="2026-12-08">8 декабря</option>
+      <option value="2026-12-09">9 декабря</option>
+      <option value="2026-12-10">10 декабря</option>
+      <option value="2026-12-11">11 декабря</option>
+      <option value="2026-12-12">12 декабря</option>
+      <option value="2026-12-13">13 декабря</option>
+      <option value="2026-12-14">14 декабря</option>
+      <option value="2026-12-15">15 декабря</option>
+      <option value="2026-12-16">16 декабря</option>
+      <option value="2026-12-17">17 декабря</option>
+      <option value="2026-12-18">18 декабря</option>
+      <option value="2026-12-19">19 декабря</option>
+      <option value="2026-12-20">20 декабря</option>
+      <option value="2026-12-21">21 декабря</option>
+      <option value="2026-12-22">22 декабря</option>
+      <option value="2026-12-23">23 декабря</option>
+      <option value="2026-12-24">24 декабря</option>
+      <option value="2026-12-25">25 декабря</option>
+      <option value="2026-12-26">26 декабря</option>
+      <option value="2026-12-27">27 декабря</option>
+      <option value="2026-12-28">28 декабря</option>
+      <option value="2026-12-29">29 декабря</option>
+      <option value="2026-12-30">30 декабря</option>
+      <option value="2026-12-31">31 декабря</option>
+      <option value="2027-01-01">1 января · после завершения</option>
+    </select>
+  </div>
+  <main id="calendar" class="calendar" aria-label="Декабрьский календарь"></main>
+</body>
+</html>
